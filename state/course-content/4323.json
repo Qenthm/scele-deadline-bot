@@ -142,5 +142,17 @@
     "section": "Worksheet",
     "type": "resource",
     "url": "https://scele.cs.ui.ac.id/mod/resource/view.php?id=227587"
+  },
+  "227737": {
+    "name": "Bacaan tentang AI dan CG.",
+    "section": "Reading Task",
+    "type": "resource",
+    "url": "https://scele.cs.ui.ac.id/mod/resource/view.php?id=227737"
+  },
+  "227738": {
+    "name": "Link untuk submit hasil reading task",
+    "section": "Reading Task",
+    "type": "assign",
+    "url": "https://scele.cs.ui.ac.id/mod/assign/view.php?id=227738"
   }
 }
