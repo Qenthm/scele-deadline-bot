@@ -256,5 +256,23 @@
     "section": "Topic 13",
     "type": "forum",
     "url": "https://scele.cs.ui.ac.id/mod/forum/view.php?id=227625"
+  },
+  "227803": {
+    "name": "Cloud Migration",
+    "section": "Topic 14",
+    "type": "resource",
+    "url": "https://scele.cs.ui.ac.id/mod/resource/view.php?id=227803"
+  },
+  "227820": {
+    "name": "Pengumpulan Tugas Kelompok",
+    "section": "Tugas kelompok",
+    "type": "assign",
+    "url": "https://scele.cs.ui.ac.id/mod/assign/view.php?id=227820"
+  },
+  "227821": {
+    "name": "Video Presentasi",
+    "section": "Tugas kelompok",
+    "type": "forum",
+    "url": "https://scele.cs.ui.ac.id/mod/forum/view.php?id=227821"
   }
 }
