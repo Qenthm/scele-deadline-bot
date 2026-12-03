@@ -154,5 +154,11 @@
     "section": "Reading Task",
     "type": "assign",
     "url": "https://scele.cs.ui.ac.id/mod/assign/view.php?id=227738"
+  },
+  "227861": {
+    "name": "worksheet 04",
+    "section": "Worksheet",
+    "type": "resource",
+    "url": "https://scele.cs.ui.ac.id/mod/resource/view.php?id=227861"
   }
 }
