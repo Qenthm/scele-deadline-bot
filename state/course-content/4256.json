@@ -280,5 +280,11 @@
     "section": "Topic 14",
     "type": "forum",
     "url": "https://scele.cs.ui.ac.id/mod/forum/view.php?id=227902"
+  },
+  "228055": {
+    "name": "Multi Cloud",
+    "section": "Topic 15",
+    "type": "resource",
+    "url": "https://scele.cs.ui.ac.id/mod/resource/view.php?id=228055"
   }
 }
