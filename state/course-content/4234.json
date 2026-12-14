@@ -406,5 +406,17 @@
     "section": "Week 15 - 30 Nov/02 Dec 2026: On legal implementation related to our technology",
     "type": "forum",
     "url": "https://scele.cs.ui.ac.id/mod/forum/view.php?id=227692"
+  },
+  "228211": {
+    "name": "Forum communication during the final term exam week",
+    "section": "Week of the final term exam - starting on 10 Dec 2026",
+    "type": "forum",
+    "url": "https://scele.cs.ui.ac.id/mod/forum/view.php?id=228211"
+  },
+  "228212": {
+    "name": "Final exam information - PLEASE READ THOROUGHLY",
+    "section": "Week of the final term exam - starting on 10 Dec 2026",
+    "type": "page",
+    "url": "https://scele.cs.ui.ac.id/mod/page/view.php?id=228212"
   }
 }

@@ -286,5 +286,11 @@
     "section": "Topic 15",
     "type": "resource",
     "url": "https://scele.cs.ui.ac.id/mod/resource/view.php?id=228055"
+  },
+  "228222": {
+    "name": "UAS Pilihan Ganda",
+    "section": "UAS",
+    "type": "quiz",
+    "url": "https://scele.cs.ui.ac.id/mod/quiz/view.php?id=228222"
   }
 }
