@@ -292,5 +292,11 @@
     "section": "UAS",
     "type": "quiz",
     "url": "https://scele.cs.ui.ac.id/mod/quiz/view.php?id=228222"
+  },
+  "228237": {
+    "name": "UAS Praktek",
+    "section": "UAS",
+    "type": "assign",
+    "url": "https://scele.cs.ui.ac.id/mod/assign/view.php?id=228237"
   }
 }
